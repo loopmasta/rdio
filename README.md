@@ -126,5 +126,5 @@ This repository lets a small group of testers order the hardware, build it and i
 The software is not included and does not need to be built:
 
 - **iOS app:** the new version is not available yet, so there is no download link at the moment.
-- **Firmware:** the source is not published; the built firmware is installed from the browser ([loopmasta.github.io/rdio/flash](https://loopmasta.github.io/rdio/flash/), images and notices in `docs/flash/`).
+- **Firmware:** the built firmware is installed from the browser ([loopmasta.github.io/rdio/flash](https://loopmasta.github.io/rdio/flash/), images and notices in `docs/flash/`).
 - **rdiospot (hotspot firmware):** in its own repository, [loopmasta/rdiospot](https://github.com/loopmasta/rdiospot), with a browser installer.
