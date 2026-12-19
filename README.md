@@ -1,3 +1,5 @@
+<img src="docs/flash/icon.png" width="96" alt="rdio icon: a handheld radio">
+
 # rdio
 
 **rdio** turns your iPhone into a VHF/UHF radio. It connects to one or more ESP32-powered devices equipped with radio modules over Wi-Fi. Listen to transmissions, talk with push-to-talk, save your favourite channels and repeaters, and exchange APRS messages in a familiar chat-style interface.
