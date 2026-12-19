@@ -22,7 +22,7 @@
 ## How it works
 
 - The ESP32 opens its own Wi-Fi network (or joins one you configure). The phone connects to it and talks to the radio over a WebSocket. Radios on a shared network are found automatically (Bonjour), so one app can control several of them.
-- Receive audio goes from the radio to the phone as 16 kHz mono PCM. Transmit audio goes the other way while you hold the push-to-talk button.
+- Receive audio goes from the radio to the phone as 8 kHz mono G.711 A-law, in 20 ms frames. Transmit audio goes the other way in the same format while you hold the push-to-talk button.
 - The module is tuned, squelched and keyed by the ESP32 through its UART and PTT lines, and a further line sets its transmit power.
 - Bluetooth is not used.
 
