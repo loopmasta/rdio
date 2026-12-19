@@ -46,6 +46,10 @@ Not done yet: a scan function in the app.
 
 The carrier board below is designed and routed; its [README](hardware/radio/README.md) lists the checks it passes and what is still to be verified at the bench. The harmonic filters below are **designed but not built or measured yet**. They are simulated only; check them with a NanoVNA before relying on them.
 
+## Firmware
+
+Install the rdio firmware on the carrier board from the browser, over USB: **[loopmasta.github.io/rdio/flash](https://loopmasta.github.io/rdio/flash/)** (Chrome or Edge on a computer). After the install the radio opens its own Wi-Fi network `rdio` (password `12345678`); join it with the phone and set the radio up in the app (band, Wi-Fi network, password).
+
 ## rdiospot: the board as a hotspot
 
 **[rdiospot](https://github.com/loopmasta/rdiospot)** is a second firmware for the carrier board below: a simplex SvxLink hotspot. Your handheld talks on one fixed 2 m or 70 cm frequency to the board, and the board carries the audio over Wi-Fi to the FM-Funknetz talk groups. It is set up and run from a web page on the board itself, no app needed. Install it from the browser: [loopmasta.github.io/rdiospot](https://loopmasta.github.io/rdiospot/).
@@ -117,10 +121,10 @@ Transmitting needs an amateur radio licence and must follow the rules that apply
 
 ## Repository contents
 
-This repository lets a small group of testers order the hardware, build it and install the app, with no software knowledge or development tools. It holds the hardware design (`hardware/`), the screenshots (`docs/`) and this description.
+This repository lets a small group of testers order the hardware, build it and install the app, with no software knowledge or development tools. It holds the hardware design (`hardware/`), the screenshots and the firmware installer (`docs/`) and this description.
 
 The software is not included and does not need to be built:
 
 - **iOS app:** the new version is not available yet, so there is no download link at the moment.
-- **Firmware:** not published here. The web flasher has been removed, so there is no browser installer for the firmware at the moment.
+- **Firmware:** the source is not published; the built firmware is installed from the browser ([loopmasta.github.io/rdio/flash](https://loopmasta.github.io/rdio/flash/), images and notices in `docs/flash/`).
 - **rdiospot (hotspot firmware):** in its own repository, [loopmasta/rdiospot](https://github.com/loopmasta/rdiospot), with a browser installer.
