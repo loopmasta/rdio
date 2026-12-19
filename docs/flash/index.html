@@ -4,13 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>rdio firmware installer</title>
+<link rel="icon" type="image/png" href="icon.png"><link rel="apple-touch-icon" href="icon.png">
 <style>
   :root { color-scheme: light dark; --bg: #f2f2f7; --card: #ffffff; --text: #1c1c1e; --muted: #6c6c70; --accent: #b8730a; --line: #d1d1d6; }
   @media (prefers-color-scheme: dark) { :root { --bg: #000000; --card: #1c1c1e; --text: #f2f2f7; --muted: #98989d; --accent: #e0952b; --line: #38383a; } }
   * { box-sizing: border-box; }
   body { margin: 0; padding: 24px 16px 48px; background: var(--bg); color: var(--text); font: 16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
   main { max-width: 640px; margin: 0 auto; }
-  h1 { font-size: 28px; margin: 8px 0 4px; }
+  header { display: flex; align-items: center; gap: 14px; margin: 8px 0 4px; }
+  header img { width: 48px; height: 48px; border-radius: 11px; border: 1px solid var(--line); }
+  h1 { font-size: 28px; margin: 0; }
   h2 { font-size: 18px; margin: 28px 0 8px; }
   p, li { color: var(--text); }
   .muted { color: var(--muted); }
@@ -27,7 +30,7 @@
 </head>
 <body>
 <main>
-  <h1>rdio firmware installer</h1>
+  <header><img src="icon.png" alt=""><h1>rdio firmware installer</h1></header>
   <p class="muted">Installs the rdio firmware on the ESP32 of the rdio carrier board from this page, over USB. Firmware version <strong id="version">…</strong>.</p>
 
   <div class="card install">
