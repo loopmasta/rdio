@@ -48,11 +48,7 @@ The carrier board below is designed and routed; its [README](hardware/radio/READ
 
 ## rdiospot: the board as a hotspot
 
-<img src="https://loopmasta.github.io/rdiospot/icon.png" width="64" align="left" alt="rdiospot icon: a handheld radio">
-
 **[rdiospot](https://github.com/loopmasta/rdiospot)** is a second firmware for the carrier board below: a simplex SvxLink hotspot. Your handheld talks on one fixed 2 m or 70 cm frequency to the board, and the board carries the audio over Wi-Fi to the FM-Funknetz talk groups. It is set up and run from a web page on the board itself, no app needed. Install it from the browser: [loopmasta.github.io/rdiospot](https://loopmasta.github.io/rdiospot/).
-
-<br clear="left">
 
 ## Hardware
 
