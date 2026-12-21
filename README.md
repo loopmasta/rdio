@@ -6,11 +6,11 @@
 
 <table>
   <tr>
-    <td align="center"><img src="docs/1-main.png" width="150" alt="Main screen: frequency, signal and audio meters, channel list"></td>
-    <td align="center"><img src="docs/2-transmit.png" width="150" alt="Transmitting: push-to-talk"></td>
+    <td align="center"><img src="docs/1-main.png" width="150" alt="Main screen: receiving, frequency, audio level, channel list"></td>
+    <td align="center"><img src="docs/2-transmit.png" width="150" alt="Transmitting: on air with the transmit timer, push-to-talk"></td>
     <td align="center"><img src="docs/3-aprs.png" width="150" alt="APRS chat with heard stations"></td>
-    <td align="center"><img src="docs/4-editor.png" width="150" alt="Channel editor: frequency, simplex or duplex, tones, tone burst"></td>
-    <td align="center"><img src="docs/5-settings.png" width="150" alt="Settings sheet: APRS beacon and radio"></td>
+    <td align="center"><img src="docs/4-editor.png" width="150" alt="Channel editor: frequency, simplex, duplex or scan, tones, tone burst"></td>
+    <td align="center"><img src="docs/5-settings.png" width="150" alt="Settings sheet: squelch, transmit sound, APRS beacon"></td>
   </tr>
   <tr>
     <td align="center">Main screen</td>
