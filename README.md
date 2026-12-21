@@ -2,6 +2,8 @@
 
 **rdio** turns your iPhone into a VHF/UHF radio. It connects to one or more ESP32-powered devices equipped with radio modules over Wi-Fi. Listen to transmissions, talk with push-to-talk, save your favourite channels and repeaters, and exchange APRS messages in a familiar chat-style interface.
 
+**[Get the app on the App Store](https://apps.apple.com/de/app/rdio/id6831735571?l=en-GB)**
+
 <table>
   <tr>
     <td align="center"><img src="docs/1-main.png" width="150" alt="Main screen: frequency, signal and audio meters, channel list"></td>
@@ -40,9 +42,7 @@
 
 ## Status
 
-Working on a real radio: receive, transmit, channel handling, tones, tone burst, APRS decoding, and the APRS position beacon (tested over the air).
-
-Not done yet: a scan function in the app.
+Working on a real radio: receive, transmit, channel handling, tones, tone burst, scan, APRS decoding, and the APRS position beacon (tested over the air).
 
 The carrier board below is designed and routed; its [README](hardware/radio/README.md) lists the checks it passes and what is still to be verified at the bench. The harmonic filters below are **designed but not built or measured yet**. They are simulated only; check them with a NanoVNA before relying on them.
 
@@ -125,6 +125,6 @@ This repository lets a small group of testers order the hardware, build it and i
 
 The software is not included and does not need to be built:
 
-- **iOS app:** the new version is not available yet, so there is no download link at the moment.
+- **iOS app:** [download rdio from the App Store](https://apps.apple.com/de/app/rdio/id6831735571?l=en-GB) (version 2.0 or later; it needs the firmware below).
 - **Firmware:** the built firmware is installed from the browser ([loopmasta.github.io/rdio/flash](https://loopmasta.github.io/rdio/flash/), images and notices in `docs/flash/`).
 - **rdiospot (hotspot firmware):** in its own repository, [loopmasta/rdiospot](https://github.com/loopmasta/rdiospot), with a browser installer.
