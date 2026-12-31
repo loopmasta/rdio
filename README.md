@@ -64,16 +64,20 @@ A 57.4 × 26.0 mm two-layer board for an ESP32 38-pin DevKit (NodeMCU-32S style)
 
 <table>
   <tr>
-    <td align="center"><img src="hardware/radio/rdio-live-top.png" width="420" alt="Photo of the assembled carrier board from the top: DevKit plugged on, right-angle SMA jack"></td>
-    <td align="center"><img src="hardware/radio/rdio-live-bottom.png" width="420" alt="Photo of the assembled carrier board from the bottom: radio module and SMA jack"></td>
+    <td align="center">Top: DevKit (the audio and supply parts are under it), SMA jack</td>
+    <td align="center">Bottom: radio module, SMA jack, DevKit pin rows</td>
   </tr>
   <tr>
     <td align="center"><img src="hardware/radio/rdio-pcb-3d.png" width="420" alt="Top side of the carrier board with the DevKit on top and the SMA jack"></td>
     <td align="center"><img src="hardware/radio/rdio-pcb-bottom.png" width="420" alt="Bottom side of the carrier board with the radio module, the SMA jack and the DevKit below"></td>
   </tr>
   <tr>
-    <td align="center">Top: DevKit (the audio and supply parts are under it), SMA jack</td>
-    <td align="center">Bottom: radio module, SMA jack, DevKit pin rows</td>
+    <td align="center">Photo of the assembled board, top</td>
+    <td align="center">Photo of the assembled board, bottom</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="hardware/radio/rdio-live-top.png" width="420" alt="Photo of the assembled carrier board from the top: DevKit plugged on, right-angle SMA jack"></td>
+    <td align="center"><img src="hardware/radio/rdio-live-bottom.png" width="420" alt="Photo of the assembled carrier board from the bottom: radio module and SMA jack"></td>
   </tr>
 </table>
 
