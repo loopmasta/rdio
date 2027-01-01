@@ -36,7 +36,7 @@
 - **Several radios:** each radio announces itself on the network as a Bonjour service (`_rdio._tcp`, with its name, module type and firmware version). The app lists the radios it finds in Settings → Radio and switches between them with one tap. Give every radio its own name (Settings → Radio Name), because the name is also its Wi-Fi and host name.
 - **Phone microphone chain** with a compressor and a mic level setting, the radio limits the transmit level so the deviation cannot be exceeded.
 - **Native iOS design**: system controls, Light and Dark Mode, Dynamic Type, VoiceOver, haptics, no navigation bar.
-- **Transmit safety**: the app only transmits inside the selected band, and the firmware releases the push-to-talk line when the connection drops, when no audio arrives, and after 120 seconds. Only one client can transmit.
+- **Transmit safety**: the app only transmits inside the selected band, and the firmware releases the push-to-talk line when the connection drops, when no audio arrives, and at the time limit (5 minutes by default; a received signal that lasts longer is muted). Only one client can transmit.
 - **Transmit power:** high (1 W) or low (0.5 W) with a switch in Settings → Radio. The radio remembers the choice; low power draws about half as much from the battery while transmitting.
 - Firmware updates over Wi-Fi.
 
