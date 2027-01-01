@@ -25,12 +25,12 @@
 <body>
 <main>
   <h1>rdio privacy policy</h1>
-  <p class="muted">For the rdio app for iPhone, the rdio radio firmware and this web site. Last updated: 16 November 2026.</p>
+  <p class="muted">For the rdio app for iPhone, the rdio radio firmware and this web site. Last updated: 2 January 2027.</p>
 
   <div class="summary">
     <strong>In short:</strong> rdio has no accounts, no analytics, no advertising and no tracking, and it sends nothing to the developer or to any server of ours.
-    The app only talks to your own radio on your own network. The one thing that can leave your control is your position and call sign when you
-    switch on the APRS beacon: that is broadcast over amateur radio, which is public by nature.
+    The app only talks to your own radio on your own network. What can leave your control is what you transmit: your voice, your call sign, APRS messages, SSTV pictures and, if you switch on the
+    APRS beacon, your position. That is broadcast over amateur radio, which is public by nature.
   </div>
 
   <h2>Who is responsible</h2>
@@ -41,8 +41,13 @@
     <tr><th>Data</th><th>What for</th><th>Where it goes</th></tr>
     <tr>
       <td><strong>Microphone</strong></td>
-      <td>Your voice is picked up only while you hold the push-to-talk button, so it can be transmitted by the radio.</td>
+      <td>To transmit your voice with push to talk. The microphone is open while the app is on screen and connected, so that a transmission starts without delay (iOS shows its orange dot), but the sound is used only while push to talk is active. In the background the microphone is off.</td>
       <td>Over the local Wi-Fi network to your radio, which transmits it by radio. It is not recorded or stored by the app.</td>
+    </tr>
+    <tr>
+      <td><strong>Photos and camera</strong> (only when you use SSTV)</td>
+      <td>To send a picture you choose in the iOS photo picker or take with the camera, and to save a received picture if you choose Save Image. The app sees only the photo you pick, not your library.</td>
+      <td>The picture is made small on the phone and sent to your radio, which broadcasts it. Anyone with a receiver can see it. The app keeps it only in memory.</td>
     </tr>
     <tr>
       <td><strong>Location</strong> (only while the app is in use, approximate, about 100 m)</td>
@@ -55,9 +60,9 @@
       <td>Stored on the phone. When you transmit, they are broadcast over radio like the position.</td>
     </tr>
     <tr>
-      <td><strong>Channels and settings</strong> (frequencies, squelch, band, microphone level, beacon settings)</td>
+      <td><strong>Channels and settings</strong> (frequencies, squelch, band, push to talk, transmit sound, time limit, beacon settings)</td>
       <td>So the app is set up the way you left it.</td>
-      <td>Stored on the phone only.</td>
+      <td>Stored on the phone. Settings of the radio itself (squelch, band, transmit power, time limit) are also stored in your radio.</td>
     </tr>
     <tr>
       <td><strong>Radio password</strong></td>
@@ -65,9 +70,9 @@
       <td>Stored in the iPhone Keychain. It is never sent in the clear: the app answers a challenge from the radio with a hash.</td>
     </tr>
     <tr>
-      <td><strong>Received radio traffic</strong> (APRS packets and messages you hear)</td>
-      <td>To show the APRS chat.</td>
-      <td>Kept in memory while the app runs and not saved. Tapping a call sign or a position opens QRZ.com or Apple Maps, which then see what you tapped, under their own policies.</td>
+      <td><strong>Received radio traffic</strong> (APRS packets, messages and SSTV pictures)</td>
+      <td>To show the APRS chat and the received picture.</td>
+      <td>Kept in memory while the app runs and not saved, unless you save or share a picture yourself. Tapping a call sign or a position opens QRZ.com or Apple Maps, which then see what you tapped, under their own policies.</td>
     </tr>
   </table>
 
